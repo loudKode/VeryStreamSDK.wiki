@@ -24,7 +24,7 @@ Welcome to the VeryStreamSDK wiki!
 
 # Example:
 ```vb.net
-Dim cLENT As VeryStreamSDK.IClient = New VeryStreamSDK.VClient("b178084a812e22ca2e3f", "4TqE8BqrZMg")
+Dim cLENT As VeryStreamSDK.IClient = New VeryStreamSDK.VClient("e22ca2e3f", "BqrZMg")
 Dim RSLT = Await cLENT.UserInfo
 Dim RSLT = Await cLENT.ListFolder(TextBox1.Text)
 Dim RSLT = Await cLENT.CreateNewFolder("tzt2", String.Empty)
