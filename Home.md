@@ -1,6 +1,6 @@
 Welcome to the VeryStreamSDK wiki!
 
-> [Supported File Sharing Services](https://github.com/loudKode/XfileMirrorSDK/wiki/Supported-File-Sharing-Services)
+`Download:`[https://github.com/loudKode/VeryStreamSDK/releases](https://github.com/loudKode/VeryStreamSDK/releases)
 # Functions:
 ```vb.net
     Function UserInfo() As Task(Of JSON_UserInfo)
